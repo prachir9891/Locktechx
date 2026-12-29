@@ -1,28 +1,5 @@
 import { BRAND_NAME, CONTACT_CONFIG } from '../config/brand';
 
-export const PRIVACY_SECTIONS = [
-  {
-    title: '1. Scope & Purpose of Data Processing',
-    body: `${BRAND_NAME} provides mobile device management, digital activation key administration, and EMI installment tracking software for authorized distributors, mobile retailers, and lending partners. Information collected through this website and platform workflows is used strictly to deliver partner onboarding, product demonstrations, device enrollment lifecycle management, and payment reminder operations.`,
-  },
-  {
-    title: '2. Categories of Information Handled',
-    body: 'Depending on whether you visit our website or operate an authorized partner account, processed information may include business contact details (name, company name, business email, phone number, city/state), partner hierarchy identifiers, device enrollment metadata (such as IMEI and policy state), and installment schedule or settlement logs entered by authorized retail or lending operators.',
-  },
-  {
-    title: '3. Device Management & Customer Transparency',
-    body: `When a financed smartphone is enrolled onto ${BRAND_NAME}, enrollment occurs at the point of sale with customer disclosure and documented consent under the applicable financing agreement. Our device management policies focus on installment status communication and authorized policy controls—never accessing unrelated personal files, private photos, or personal conversations.`,
-  },
-  {
-    title: '4. Role-Based Access & Security Practices',
-    body: 'Access to operational dashboards is segmented by partner role (administrator, distributor, retailer, or finance desk). Actions such as digital key allocation, payment verification, and device policy updates are logged with timestamps and operator identifiers to support accountability.',
-  },
-  {
-    title: '5. Data Retention & Legal Review Notice',
-    body: `Inquiry records and operational logs are retained only as long as necessary to fulfill business communications, contractual obligations, or applicable legal recordkeeping duties. [Legal Review Required Before Publication: Update this section with exact retention periods, regional data protection statutory references, and designated Grievance/Data Protection Officer contact details prior to production launch. Contact: ${CONTACT_CONFIG.legalEmail}]`,
-  },
-];
-
 export const TERMS_SECTIONS = [
   {
     title: '1. Platform Scope & Authorized Business Use',

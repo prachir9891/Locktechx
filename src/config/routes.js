@@ -15,7 +15,6 @@ export const ROUTES = {
   FAQ: '/faq',
   CONTACT: '/contact',
   PARTNER: '/become-partner',
-  PRIVACY: '/privacy-policy',
   TERMS: '/terms-and-conditions',
 };
 

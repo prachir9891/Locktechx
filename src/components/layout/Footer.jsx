@@ -130,11 +130,6 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to={ROUTES.PRIVACY} className="hover:text-brand-cyan transition-colors">
-                  Privacy Policy
-                </Link>
-              </li>
-              <li>
                 <Link to={ROUTES.TERMS} className="hover:text-brand-cyan transition-colors">
                   Terms &amp; Conditions
                 </Link>

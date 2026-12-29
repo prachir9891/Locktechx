@@ -18,7 +18,6 @@ const BlogDetailPage = lazy(() => import('./pages/BlogDetailPage'));
 const FaqPage = lazy(() => import('./pages/FaqPage'));
 const ContactPage = lazy(() => import('./pages/ContactPage'));
 const BecomePartnerPage = lazy(() => import('./pages/BecomePartnerPage'));
-const PrivacyPolicyPage = lazy(() => import('./pages/PrivacyPolicyPage'));
 const TermsPage = lazy(() => import('./pages/TermsPage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 
@@ -54,7 +53,6 @@ export default function App() {
               <Route path={ROUTES.FAQ} element={<FaqPage />} />
               <Route path={ROUTES.CONTACT} element={<ContactPage />} />
               <Route path={ROUTES.PARTNER} element={<BecomePartnerPage />} />
-              <Route path={ROUTES.PRIVACY} element={<PrivacyPolicyPage />} />
               <Route path={ROUTES.TERMS} element={<TermsPage />} />
               <Route path="*" element={<NotFoundPage />} />
             </Routes>
